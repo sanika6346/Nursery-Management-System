@@ -12,3 +12,5 @@ Technologies:
 3. SQLite Database
 
 This project will help nursery owners organize their daily activities, manage plant inventory, maintain customer records, and improve nursery management.
+It helps maintain plant details, customer records, sales information, and stock availability.
+

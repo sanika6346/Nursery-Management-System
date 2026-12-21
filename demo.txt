@@ -1,0 +1,16 @@
+NURSERY MANAGEMENT SYSTEM
+
+Project Description:
+
+This project aims to help nursery owners manage plants, flowers, seeds, and gardening products efficiently. It helps maintain plant details, customer records, sales information, and stock availability.
+
+Project Status: Demo Version
+
+Technologies:
+1. Python
+2. Django
+3. SQLite Database
+
+This project will help nursery owners organize their daily activities, manage plant inventory, maintain customer records, and improve nursery management.
+It helps maintain plant details, customer records, sales information, and stock availability.
+
